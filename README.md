@@ -239,7 +239,7 @@ Details: [`Project_E_Regulated_Compliance/README.md`](Project_E_Regulated_Compli
 Avg_Won_Odds can never fall below 1.0; the Wilson CI stays inside [0,100] and
 the published Champions League bound reproduces; the bot detector flags a
 synthetic scripted account while clearing humans and batch slips; the shipped
-s sample passes schema and synthetic-ID gates; the compliance engine meets its
+ sample passes schema and synthetic-ID gates; the compliance engine meets its
 recall/precision bars. GitHub Actions runs the suite plus a smoke-run of every
 entry point on Python 3.11 and 3.12 for each push (badge at the top).
 
