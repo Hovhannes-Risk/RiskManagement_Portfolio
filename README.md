@@ -313,10 +313,11 @@ All scripts read from a single shared synthetic sample — `Project_A_Dashboard/
 ---
 
 ## About
+15 years of experience in high-volume risk management, real-time pricing, and operations leadership — progressing from Real-Time Pricing & Risk Specialist (2011–2017) to Operations & Live Trading Manager leading a 70-person team (2017–2024), and Risk Manager focusing on Anti-Fraud, anomaly detection, and AML automation (2025–Present).
 
-15 years in the sports-betting industry — live trader (2011–2017), live manager on the basketball desk (2017–2024), now risk manager (2025–). This portfolio is the technical companion to operational experience: the methodology document is what a senior risk manager actually thinks about; the code is what makes that thinking reproducible.
+This portfolio is the technical companion to operational experience: the methodology document reflects how a senior risk manager evaluates exposure and anomalies; the code makes that thinking reproducible and scalable.
 
-Open to roles in **AI-enabled risk management**, **trading risk**, and **sportsbook quant analytics**.
+*Open to senior roles in Risk Management, Anti-Fraud, Risk Analytics, Compliance, and Operations Leadership across insurance, banking, fintech, and high-volume digital enterprises.*
 
 ---
 
