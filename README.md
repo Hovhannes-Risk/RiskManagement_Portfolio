@@ -27,9 +27,28 @@ Quick tour of real‑time risk monitoring, bot detection, and PDF reporting.
 
 ## TL;DR
 
-Five production-style projects analysing a **fully synthetic 526,232-bet dataset** across **12,208 accounts** and **19 sports** — generated deterministically (seed 42) by a committed generator that plants realistic risk patterns sized from 15 years of live-book experience. Synthetic ground truth means detector quality is **provable, not claimed**: CI verifies recall of the planted bots, sharps, and coordinated pairs on every push. No real player data exists anywhere in this repository or its history.
-End-to-end: data cleaning → anomaly detection → interactive dashboard → automated PDF reporting → **AI-enabled weekly analysis with human-judgment override layer** → AML/RG compliance rules engine.
-Shared analytical primitives live in the unit-tested `risk_core/` package; **21 pytest checks run in CI on every push** (badge above).
+# Enterprise Risk Analytics, Anti-Fraud & Compliance Portfolio
+
+[![CI](https://github.com/Hovhannes-Risk/RiskManagement_Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Hovhannes-Risk/RiskManagement_Portfolio/actions)
+
+**Production-style risk monitoring, anomaly detection, automated executive reporting, and AML compliance workflows.**  
+*Hovhannes Asatryan — 15 years of experience in high-volume risk management, real-time pricing, and operations leadership (leading teams of up to 70 specialists).*
+
+> **Cross-Industry Applicability:** While the underlying synthetic dataset models high-frequency digital transactions (526,232 records across 12,208 accounts), the analytical architecture—behavioral anomaly detection, collusion/multi-account clustering, automated executive PDF reporting, AML escalation queues, and human-in-the-loop AI governance—transfers directly to **insurance (claims anti-fraud, underwriting risk), banking, and fintech operations**.
+
+### Live Demo
+* **Interactive Risk Dashboard:** https://hovhannes-risk-dashboard.streamlit.app/ *(KPI monitoring, high-risk entity drill-down, suspicious-pair alerts, and one-click PDF export)*
+
+### Executive Summary (TL;DR)
+Five end-to-end risk management modules built on a **100% synthetic, deterministic dataset** (seed 42 — zero real client data anywhere in this repository or its history):
+
+1. **Interactive Risk Dashboard (`Project_A_Dashboard`):** Real-time KPI tracking, risk-band filtering, collusion/multi-account alert views, and one-click management PDF exports.
+2. **ML & Statistical Anomaly Detection (`Project_B_ML_Anomaly_Detection`):** Conservative ensemble (Isolation Forest + Z-Score + IQR) combined with high-frequency behavioral rules to flag suspicious entities for human review.
+3. **Automated Executive Reporting (`Project_C_Automated_Reports`):** Scheduled Daily Risk Reports and Weekly Executive Summaries generated directly to PDF—eliminating hours of manual Excel aggregation.
+4. **AI-Enabled Risk Analysis with Human Override (`Project_D_AI_Risk_Analysis`):** Structured workflow where Python handles 100% of calculations, an LLM drafts the weekly brief, and a senior risk manager audits every recommendation (*50% override rate documented — AI synthesizes, humans hold the gating function*).
+5. **Regulated Compliance & AML Rules Engine (`Project_E_Regulated_Compliance`):** Typed monitoring rules for suspicious transaction structuring and behavioral risk escalation, routing alerts to a human review queue with verified recall (≥80%) and controlled false-positive rates (≤5%).
+
+*All core calculations are isolated in a unit-tested `risk_core/` package with **21 automated `pytest` checks** running in GitHub Actions CI on every push.*
 
 **Headline findings — every one reproducible from the seeded generator:**
 
